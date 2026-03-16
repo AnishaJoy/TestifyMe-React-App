@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700|Roboto:400,500,700');
+
+/* Reset and Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    color: #5f5f5f;
+    line-height: 1.5;
+}
+
+h2, h3, h4, h5, h6 {
+    color: #262626;
+    line-height: 1.2;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+}
+
+a {
+    transition: all 500ms ease 0s;
+    text-decoration: none;
+    outline: none;
+    font-size: 14px;
+    color: #5f5f5f;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+}
+
+a:hover, a:focus {
+    color: #2f88fd;
+}
+
+ul, ol {
+    margin: 0;
+    list-style: none;
+}
+
+img {
+    height: auto;
+    max-width: 100%;
+}
+
+/* Grid System Replacement */
+.container {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 576px) { .container { max-width: 540px; } }
+@media (min-width: 768px) { .container { max-width: 720px; } }
+@media (min-width: 992px) { .container { max-width: 960px; } }
+@media (min-width: 1200px) { .container { max-width: 1140px; } }
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.no-gutters {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+.no-gutters > .col,
+.no-gutters > [class*="col-"] {
+  padding-right: 0;
+  padding-left: 0;
+}
+
+[class*="col-"] {
+  position: relative;
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.col-12 { flex: 0 0 100%; max-width: 100%; }
+
+@media (min-width: 576px) {
+    .col-sm-6 { flex: 0 0 50%; max-width: 50%; }
+}
+@media (min-width: 768px) {
+    .col-md-6 { flex: 0 0 50%; max-width: 50%; }
+}
+@media (min-width: 992px) {
+    .col-lg-3 { flex: 0 0 25%; max-width: 25%; }
+    .col-lg-4 { flex: 0 0 33.333%; max-width: 33.333%; }
+    .col-lg-5 { flex: 0 0 41.666%; max-width: 41.666%; }
+    .col-lg-7 { flex: 0 0 58.333%; max-width: 58.333%; }
+}
+
+/* Utilities */
+.ml-auto { margin-left: auto !important; }
+.mr-auto { margin-right: auto !important; }
+.mr-55 { margin-right: 55px !important; }
+.m-b-55 { margin-bottom: 55px !important; }
+.p-t-15 { padding-top: 15px !important; }
+.align-items-center { align-items: center !important; }
+.h-100 { height: 100% !important; }
+.d-flex { display: flex !important; }
+.text-center { text-align: center !important; }
+
+/* Sections */
+.section_padding_100 { padding: 100px 0; }
+.section_padding_100_20 { padding: 100px 0 20px 0; }
+
+.section_heading {
+    text-align: center;
+    margin-bottom: 80px;
+    position: relative;
+    z-index: 1;
+}
+
+.section_heading h2 {
+    font-size: 36px;
+    margin-bottom: 0;
+    text-transform: capitalize;
+    font-weight: 600;
+}
+
+.white-heading h2 {
+    color: #fff;
+}
+
+/* Backgrounds */
+.bg-img {
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.gradient-background-overlay {
+    position: relative;
+    z-index: 1;
+}
+
+.gradient-background-overlay:after {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    background: linear-gradient(to right, #3de6fa, #243eff);
+    opacity: 0.8;
+}
+
+/* Buttons */
+.medica-btn {
+    display: inline-block;
+    color: #fff;
+    background-color: transparent;
+    height: 60px;
+    padding: 0 30px;
+    line-height: 56px;
+    font-size: 14px;
+    min-width: 140px;
+    border: 2px solid #fff;
+    border-radius: 0;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+.btn--radius-2 { border-radius: 5px; }
+
+/* Preloader */
+#preloader {
+    position: fixed;
+    z-index: 9999;
+    width: 100%;
+    height: 100%;
+    background-color: #f2f4f8;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.medica-load {
+    animation: medica-load 2000ms linear infinite;
+    background: transparent;
+    border-color: #ffffff #ffffff #2f88fd;
+    border-radius: 50%;
+    border-style: solid;
+    border-width: 2px;
+    height: 60px;
+    width: 60px;
+}
+
+@keyframes medica-load {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

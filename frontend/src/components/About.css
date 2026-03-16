@@ -1,0 +1,71 @@
+.medica-about-us-area {
+    position: relative;
+    z-index: 1;
+}
+
+.medica-about-us-area:after {
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    height: 80px;
+    left: 0;
+    background-color: #e5f1f3;
+    content: '';
+    width: 100%;
+}
+
+.medica-emergency-card,
+.medica-doctors-card,
+.medica-appointment-card {
+    padding: 50px 40px;
+    background-color: #38c3fb;
+    width: 100%;
+}
+
+.medica-doctors-card { background-color: #2f88fd; }
+.medica-appointment-card { background-color: #1063cf; }
+
+.medica-emergency-card h5,
+.medica-doctors-card h5,
+.medica-appointment-card h5 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.medica-emergency-card p,
+.medica-doctors-card p,
+.medica-appointment-card p {
+    color: #fff;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.medica-about-text h2 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.medica-about-text h2 span {
+    background-color: #2f88fd;
+    color: #fff;
+    padding: 2px;
+}
+
+.medica-about-text p {
+    margin-bottom: 20px;
+    line-height: 2;
+}
+
+.medica-about-text ul li {
+    padding-left: 20px;
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.medica-about-text ul li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: #2f88fd;
+}

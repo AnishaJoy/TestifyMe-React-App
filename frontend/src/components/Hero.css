@@ -1,0 +1,22 @@
+.hero-area {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+}
+
+.height-800 {
+    height: 800px;
+}
+
+.hero-slides-content h2 {
+    color: #fff;
+    font-size: 72px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 767px) {
+    .hero-slides-content h2 {
+        font-size: 40px;
+    }
+}

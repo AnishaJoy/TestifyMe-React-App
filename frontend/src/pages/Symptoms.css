@@ -1,0 +1,36 @@
+.symptom-card {
+    background: #f2f4f8;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+}
+
+.symptom-card:hover {
+    transform: translateY(-10px);
+}
+
+.symptom-card img {
+    border-radius: 5px;
+    margin-bottom: 20px;
+    height: 150px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.symptom-card h5 {
+    margin-bottom: 20px;
+    color: #2f88fd;
+}
+
+.symptom-card ul li {
+    margin-bottom: 10px;
+    padding-left: 15px;
+    position: relative;
+}
+
+.symptom-card ul li::before {
+    content: '-';
+    position: absolute;
+    left: 0;
+}

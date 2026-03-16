@@ -1,0 +1,31 @@
+.result-page {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.result-page.positive { background-color: #fff1f1; }
+.result-page.negative { background-color: #f1fff1; }
+
+.result-card {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.result-card h2 span {
+    font-weight: 700;
+}
+
+.positive h2 span { color: #dc3545; }
+.negative h2 span { color: #28a745; }
+
+.mt-4 { margin-top: 1.5rem; }
+.mt-3 { margin-top: 1rem; }
+.mt-5 { margin-top: 3rem; }
+
+.btn-4 {
+    border-color: #262626;
+    color: #262626;
+}
